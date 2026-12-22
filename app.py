@@ -39,7 +39,9 @@ st.divider()
 
 # 6. Hiển thị bảng điểm
 st.subheader("📋 Bảng điểm sinh viên")
-st.dataframe(df, use_container_width=True)
+df_hienthi = df.copy()
+df_hienthi.insert(0, "STT", range(1, len(df_hienthi) + 1))
+st.dataframe(df_hienthi,use_container_width=True,hide_index=True)
 
 # 7. Thống kê điểm
 diem_tb = df["Tong_ket"].mean()
