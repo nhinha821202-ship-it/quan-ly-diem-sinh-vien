@@ -39,7 +39,7 @@ st.divider()
 
 # 6. Hiển thị bảng điểm
 st.subheader("📋 Bảng điểm sinh viên")
-df_hien_thi = df.rename(columns={"Tong_ket": "Tổng kết","Xep_loai": "Xếp loại"})
+df_hienthi = df.rename(columns={"Tong_ket": "Tổng kết","Xep_loai": "Xếp loại"})
 df_hienthi.insert(0, "STT", range(1, len(df_hienthi) + 1))
 st.dataframe(df_hienthi,use_container_width=True,hide_index=True)
 
